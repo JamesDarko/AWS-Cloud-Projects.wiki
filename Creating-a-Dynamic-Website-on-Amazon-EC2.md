@@ -1,4 +1,3 @@
-# Creating a Dynamic Website on Amazon EC2
 
 <img width="859" alt="Screenshot 2023-11-25 at 2 22 52 PM" src="https://github.com/JamesDarko/AWS-Cloud-Projects/assets/59957970/395ed0f8-100c-4b68-9e58-a3820f41f000">
 
